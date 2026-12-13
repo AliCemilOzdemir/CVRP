@@ -1,0 +1,23 @@
+--- results/archive/code_ac2f5cfbd192c9f7/tabu.py	2026-12-10 15:51:25.712156379 +0000
++++ src/tabu.py	2026-12-10 14:48:01.026024814 +0000
+@@ -179,14 +179,16 @@
+         lam = min(lam * lam_factor, lam_bounds[1]) if total_over > 0 \
+             else max(lam / lam_factor, lam_bounds[0])
+         if total_over == 0 and cur_dist < best_cost - 1e-9:
+-            best_cost, best_routes = cur_dist, [list(x) for x in routes if x]
+-            convergence.append((time.perf_counter() - start, best_cost))
++            # Possible new best: re-evaluate exactly (O(n), rare) so that floating-point
++            # drift of the summed deltas cannot create a fake "improvement".
++            cur_dist = total_cost(inst, routes)
++            if cur_dist < best_cost - 1e-9:
++                best_cost, best_routes = cur_dist, [list(x) for x in routes if x]
++                convergence.append((time.perf_counter() - start, best_cost))
+ 
+     # Consistency check of the O(1) delta evaluation: the incrementally tracked
+     # distance must equal a full re-evaluation of the current solution.
+     delta_drift = abs(cur_dist - total_cost(inst, routes))
+-    if best_routes is not None:
+-        best_cost = total_cost(inst, best_routes)   # remove floating-point drift
+     return {"best_cost": best_cost, "best_routes": best_routes,
+             "iterations": it, "time": time.perf_counter() - start,
+             "loop_time": time.perf_counter() - loop_start,

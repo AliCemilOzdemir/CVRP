@@ -1,0 +1,21 @@
+20 runs to do with 3 parallel workers
+  MediDrone-n101-seed15283 GA seed=1: cost=17151.365219381012 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=2: cost=17491.29701662735 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=0: cost=17252.178497132725 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=3: cost=16325.558427815415 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=4: cost=16815.444828700616 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=5: cost=17098.542681735573 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=6: cost=17279.339746222144 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=7: cost=17050.0780798436 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=8: cost=17476.646712557016 gap= checker=True
+  MediDrone-n101-seed15283 GA seed=9: cost=17297.91427175771 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=0: cost=14570.076543024825 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=1: cost=14527.209396571387 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=2: cost=14626.80138198729 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=3: cost=14575.863150913632 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=4: cost=14677.575683261384 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=5: cost=14529.72226242898 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=6: cost=14641.184716052692 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=7: cost=14729.995755798785 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=8: cost=14742.808991878095 gap= checker=True
+  MediDrone-n101-seed15283 TS seed=9: cost=14619.05156594319 gap= checker=True

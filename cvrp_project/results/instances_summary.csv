@@ -1,0 +1,9 @@
+instance,n,Q,K,total_demand,min_routes_lb,edge_type,BKS
+MediDrone-n101-seed15283,100,100,15,1387,14,MEDIDRONE,
+tiny-n7-seed7,7,100,2,94,1,MEDIDRONE,
+tiny-n8-seed8,8,100,3,139,2,MEDIDRONE,
+tiny-n9-seed9,9,100,3,184,2,MEDIDRONE,
+A-n32-k5,31,100,5,410,5,EUC_2D,784.0
+A-n45-k6,44,100,6,593,6,EUC_2D,944.0
+A-n60-k9,59,100,9,829,9,EUC_2D,1354.0
+A-n80-k10,79,100,10,942,10,EUC_2D,1763.0

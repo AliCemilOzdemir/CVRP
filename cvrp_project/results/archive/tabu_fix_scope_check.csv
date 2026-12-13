@@ -1,0 +1,11 @@
+instance,integer_distances,seed,iterations,improvements_old,improvements_new,best_old,best_new,identical_trajectory
+A-n32-k5,True,0,20000,15,15,784,784,True
+A-n32-k5,True,1,20000,15,15,784,784,True
+A-n45-k6,True,0,10000,8,8,944,944,True
+A-n45-k6,True,1,10000,8,8,944,944,True
+A-n60-k9,True,0,6000,20,20,1358,1358,True
+A-n60-k9,True,1,6000,16,16,1365,1365,True
+A-n80-k10,True,0,4000,21,21,1766,1766,True
+A-n80-k10,True,1,4000,23,23,1777,1777,True
+tiny_n9,False,0,200000,2,1,3988.432918566474,3988.4329185664737,False
+tiny_n9,False,1,200000,3,1,3988.432918566474,3988.4329185664737,False

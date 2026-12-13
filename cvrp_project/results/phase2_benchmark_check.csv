@@ -1,0 +1,13 @@
+instance,algorithm,seed,cost,routes,K,checker_ok,reference,iterations
+A-n32-k5,CW,-,842,5,5,True,784.0,0
+A-n32-k5,GA,0,829,5,5,True,784.0,63326
+A-n32-k5,TS,0,784,5,5,True,784.0,12986
+A-n45-k6,CW,-,997,7,6,False,944.0,0
+A-n45-k6,GA,0,1053,6,6,True,944.0,30672
+A-n45-k6,TS,0,944,6,6,True,944.0,6511
+A-n60-k9,CW,-,1408,9,9,True,1354.0,0
+A-n60-k9,GA,0,1408,9,9,True,1354.0,27472
+A-n60-k9,TS,0,1358,9,9,True,1354.0,3391
+A-n80-k10,CW,-,1840,10,10,True,1763.0,0
+A-n80-k10,GA,0,1837,10,10,True,1763.0,14057
+A-n80-k10,TS,0,1766,10,10,True,1763.0,2048
